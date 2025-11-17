@@ -1,0 +1,3 @@
+[submodule "R2P2"]
+	path = R2P2
+	url = git@github.com:picoruby/R2P2.git
